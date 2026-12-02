@@ -8,7 +8,7 @@ engineering. I care about data people can trust: clear lineage, solid data quali
 and pipelines that give the same answer every time they run.
 
 ## What I work on
-- **Streaming and batch pipelines** for high-throughput telemetry data
+- **High Velocity Data Pipelines** for high-throughput telemetry data
 - **Data platforms:** modelling, orchestration, reliability and cost at scale
 - **Data quality:** reconciliation, deduplication, late-arriving data, idempotent reruns
 - **Cross-functional work:** turning business questions into dependable datasets
@@ -23,7 +23,7 @@ Explore the data first, write down the decisions, then build small, tested piece
 explain line by line. I use AI tools as a pair programmer, and I check what they write.
 
 ## Tools
-Python · SQL · pandas · Spark · Kafka · Airflow · dbt · AWS · Kubernetes · Git
+Python · SQL · Pandas · Spark · Snowflake · Airflow · dbt · AWS · Git
 
 ## Get in touch
 - LinkedIn: [[[Sufyan Siddiqui](https://www.linkedin.com/in/sufyan-siddiqui-5b94b2187/)]]
